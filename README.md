@@ -12,7 +12,7 @@
 
 - Je **monte mes propres labs réseau** sous Linux : DHCP avec relais, DNS BIND9 maître/esclave, DNSSEC.
 - Je **déploie de vrais projets** : un ERP SaaS conteneurisé avec Docker, exposé via Cloudflare Tunnel.
-- Je me forme à la **cybersécurité** (Cisco CyberOps Associate) pour sécuriser ce que je construis.
+- Je me forme aux bases de la **cybersécurité** (Cisco Networking Academy) pour sécuriser ce que je construis.
 
 ---
 
@@ -52,10 +52,9 @@
 
 ---
 
-## 🎓 Certifications
+## 📚 Formation complémentaire
 
-- ⏳ **Cisco CyberOps Associate** — en préparation (Cisco Networking Academy · Code 212)
-- 📅 **AWS Certified Cloud Practitioner** — prévue en fin de Master
+- ⏳ **Introduction à la cybersécurité** — en cours (Cisco Networking Academy)
 
 ---
 
